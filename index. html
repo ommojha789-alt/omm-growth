@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OMM Growth | Premium Google Business Growth Agency</title>
+
+<meta name="description"
+content="Helping Local Businesses Grow with Google Business Profile Optimization, AI Visuals & Local SEO">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Inter',sans-serif;
+background:#050505;
+color:#fff;
+overflow-x:hidden;
+
+}
+
+body::before{
+
+content:"";
+position:fixed;
+width:600px;
+height:600px;
+background:radial-gradient(circle,#d4af3730,transparent 70%);
+left:-200px;
+top:-200px;
+filter:blur(90px);
+animation:float1 10s infinite alternate;
+z-index:-2;
+
+}
+
+body::after{
+
+content:"";
+position:fixed;
+width:700px;
+height:700px;
+background:radial-gradient(circle,#2563eb25,transparent 70%);
+right:-250px;
+bottom:-250px;
+filter:blur(100px);
+animation:float2 14s infinite alternate;
+z-index:-2;
+
+}
+
+@keyframes float1{
+
+0%{transform:translateY(0);}
+100%{transform:translateY(120px);}
+
+}
+
+@keyframes float2{
+
+0%{transform:translateX(0);}
+100%{transform:translateX(-120px);}
+
+}
+
+header{
+
+position:fixed;
+width:100%;
+padding:18px 9%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:rgba(0,0,0,.25);
+
+backdrop-filter:blur(20px);
+
+z-index:999;
+
+}
+
+.logo{
+
+font-family:'Space Grotesk',sans-serif;
+font-size:28px;
+font-weight:700;
+
+}
+
+.logo span{
+
+color:#d4af37;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+margin-left:30px;
+font-weight:500;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#d4af37;
+
+}
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:120px 10%;
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:72px;
+
+line-height:1.1;
+
+font-family:'Space Grotesk';
+
+margin-bottom:25px;
+
+}
+
+.hero h1 span{
+
+color:#d4af37;
+
+}
+
+.hero p{
+
+max-width:780px;
+
+margin:auto;
+
+font-size:20px;
+
+color:#b5b5b5;
+
+line-height:1.8;
+
+}
+
+.buttons{
+
+margin-top:45px;
+
+}
+
+.btn{
+
+padding:18px 40px;
+
+border-radius:60px;
+
+text-decoration:none;
+
+font-weight:700;
+
+display:inline-block;
+
+margin:10px;
+
+transition:.4s;
+
+}
+
+.primary{
+
+background:#d4af37;
+
+color:black;
+
+}
+
+.primary:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 40px rgba(212,175,55,.35);
+
+}
+
+.secondary{
+
+border:2px solid #d4af37;
+
+color:white;
+
+}
+
+.secondary:hover{
+
+background:#d4af37;
+
+color:black;
+
+}
+
+.stats{
+
+margin-top:90px;
+
+display:flex;
+
+justify-content:center;
+
+gap:60px;
+
+flex-wrap:wrap;
+
+}
+
+.card{
+
+background:#101010;
+
+border:1px solid rgba(255,255,255,.08);
+
+padding:35px;
+
+width:220px;
+
+border-radius:22px;
+
+transition:.4s;
+
+backdrop-filter:blur(15px);
+
+}
+
+.card:hover{
+
+transform:translateY(-12px);
+
+border-color:#d4af37;
+
+}
+
+.number{
+
+font-size:40px;
+
+font-weight:700;
+
+color:#d4af37;
+
+margin-bottom:12px;
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:44px;
+
+}
+
+nav{
+
+display:none;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<span>OMM</span> Growth
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#">Services</a>
+
+<a href="#">Portfolio</a>
+
+<a href="#">Pricing</a>
+
+<a href="#">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>
+
+Turn Your Google Business Profile Into Your
+
+<span>Best Salesperson.</span>
+
+</h1>
+
+<p>
+
+Helping local businesses attract more customers through Google Business Profile Optimization, AI-powered visuals, Local SEO and premium branding.
+
+</p>
+
+<div class="buttons">
+
+<a class="btn primary" href="#">
+
+Get Free Audit
+
+</a>
+
+<a class="btn secondary" href="#">
+
+View Portfolio
+
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="card">
+
+<div class="number">100%</div>
+
+<p>Premium Quality</p>
+
+</div>
+
+<div class="card">
+
+<div class="number">24h</div>
+
+<p>Fast Response</p>
+
+</div>
+
+<div class="card">
+
+<div class="number">AI</div>
+
+<p>Powered Workflow</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
